@@ -1,0 +1,785 @@
+
+/* MAIN EDUCATION SECTION */
+
+.genetics-section {
+  background: #160d12;
+  padding: 110px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.genetics-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.genetics-label {
+  color: #d66a86;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.genetics-content h2 {
+  font-family: 'Lora', serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  color: #fff5f7;
+  margin-bottom: 45px;
+}
+
+.genetics-content h2 span {
+  color: #b53b5c;
+  font-style: italic;
+}
+
+
+/* TWO DEGREE CARDS SIDE BY SIDE */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+
+/* DEGREE CARD */
+
+.genetics-card {
+  background: linear-gradient(
+    135deg,
+    #28141e,
+    #1b1016
+  );
+
+  border: 1px solid rgba(181, 59, 92, 0.3);
+  border-radius: 24px;
+  padding: 35px;
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.genetics-card:hover {
+  transform: translateY(-8px);
+  border-color: #b53b5c;
+  box-shadow: 0 20px 55px rgba(181, 59, 92, 0.15);
+}
+
+
+/* DNA DOUBLE HELIX ANIMATION */
+
+.dna-animation {
+  position: relative;
+  width: 250px;
+  height: 150px;
+  margin: 10px auto 35px;
+  perspective: 600px;
+}
+
+.dna-pair {
+  position: absolute;
+  left: calc(var(--i) * 20px);
+  top: 50%;
+  width: 14px;
+  height: 115px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  transform: translateY(-50%);
+
+  animation: dna-helix 3s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.2s);
+}
+
+.dna-strand-one,
+.dna-strand-two {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  z-index: 2;
+  box-shadow: 0 0 15px currentColor;
+}
+
+.dna-strand-one {
+  background: #e66b91;
+  color: #e66b91;
+}
+
+.dna-strand-two {
+  background: #9b477e;
+  color: #9b477e;
+}
+
+.dna-connector {
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  height: 3px;
+
+  background: linear-gradient(
+    90deg,
+    #e66b91,
+    #9b477e
+  );
+
+  border-radius: 5px;
+}
+
+@keyframes dna-helix {
+  0%, 100% {
+    transform: translateY(-50%) rotateX(0deg);
+    opacity: 1;
+  }
+
+  50% {
+    transform: translateY(-50%) rotateX(180deg);
+    opacity: 0.65;
+  }
+}
+
+
+/* MICROSCOPE ANIMATION */
+
+.microscope-animation {
+  position: relative;
+  width: 250px;
+  height: 150px;
+  margin: 10px auto 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Eyepiece */
+
+.microscope-eyepiece {
+  position: absolute;
+  top: 5px;
+  left: 112px;
+
+  width: 25px;
+  height: 45px;
+
+  background: linear-gradient(
+    90deg,
+    #9b477e,
+    #e66b91,
+    #9b477e
+  );
+
+  border-radius: 6px 6px 3px 3px;
+
+  transform: rotate(-25deg);
+  animation: microscope-move 3s ease-in-out infinite;
+}
+
+/* Microscope body */
+
+.microscope-body {
+  position: relative;
+  width: 150px;
+  height: 135px;
+}
+
+/* Main curved arm */
+
+.microscope-arm {
+  position: absolute;
+  top: 28px;
+  left: 51px;
+
+  width: 65px;
+  height: 75px;
+
+  border: 13px solid #b53b5c;
+  border-left-color: transparent;
+  border-bottom-color: transparent;
+
+  border-radius: 0 55px 0 0;
+
+  transform: rotate(5deg);
+
+  filter: drop-shadow(0 0 7px rgba(230, 107, 145, 0.4));
+}
+
+/* Joint */
+
+.microscope-joint {
+  position: absolute;
+  top: 60px;
+  left: 49px;
+
+  width: 19px;
+  height: 19px;
+
+  border-radius: 50%;
+  background: #e66b91;
+
+  box-shadow: 0 0 12px #e66b91;
+}
+
+/* Objective lens */
+
+.microscope-lens {
+  position: absolute;
+  top: 85px;
+  left: 45px;
+
+  width: 12px;
+  height: 30px;
+
+  background: linear-gradient(
+    90deg,
+    #9b477e,
+    #e66b91
+  );
+
+  border-radius: 3px;
+
+  transform: rotate(15deg);
+}
+
+/* Slide stage */
+
+.microscope-stage {
+  position: absolute;
+  top: 106px;
+  left: 22px;
+
+  width: 85px;
+  height: 8px;
+
+  background: #e66b91;
+  border-radius: 5px;
+
+  box-shadow: 0 0 10px rgba(230, 107, 145, 0.5);
+
+  animation: microscope-stage-move 2.5s ease-in-out infinite;
+}
+
+/* Base */
+
+.microscope-base {
+  position: absolute;
+  bottom: 0;
+  left: 25px;
+
+  width: 110px;
+  height: 12px;
+
+  background: linear-gradient(
+    90deg,
+    #9b477e,
+    #e66b91
+  );
+
+  border-radius: 50% 50% 8px 8px;
+}
+
+/* Light under microscope */
+
+.microscope-light {
+  position: absolute;
+  top: 117px;
+  left: 55px;
+
+  width: 28px;
+  height: 15px;
+
+  background: #e66b91;
+  border-radius: 50%;
+
+  filter: blur(12px);
+
+  animation: microscope-glow 2s ease-in-out infinite;
+}
+
+
+/* MICROSCOPE MOVEMENTS */
+
+@keyframes microscope-move {
+  0%, 100% {
+    transform: rotate(-25deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(-20deg) translateY(-4px);
+  }
+}
+
+@keyframes microscope-stage-move {
+  0%, 100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(8px);
+  }
+}
+
+@keyframes microscope-glow {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+}
+
+
+/* DEGREE CONTENT */
+
+.genetics-card h3 {
+  font-family: 'Lora', serif;
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  color: #fff5f7;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  min-height: 85px;
+}
+
+.degree-status {
+  display: inline-block;
+
+  color: #e9a2b5;
+  background: rgba(181, 59, 92, 0.15);
+
+  padding: 8px 16px;
+  border-radius: 30px;
+
+  font-size: 0.85rem;
+  margin-bottom: 25px;
+}
+
+.genetics-description {
+  font-family: 'Poppins', sans-serif;
+  color: #c5aeb6;
+  font-size: 0.9rem;
+  line-height: 2;
+
+  margin-bottom: 30px;
+}
+
+
+/* INTEREST TAGS */
+
+.genetics-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.genetics-interests span {
+  padding: 10px 16px;
+
+  border: 1px solid rgba(181, 59, 92, 0.4);
+  border-radius: 25px;
+
+  color: #e9b4c2;
+  font-size: 0.78rem;
+
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.7;
+
+  transition: all 0.3s ease;
+}
+
+.genetics-interests span:hover {
+  background: #801f3a;
+  color: white;
+  border-color: #b53b5c;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .education-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .genetics-card h3 {
+    min-height: auto;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .genetics-section {
+    padding: 75px 0;
+  }
+
+  .genetics-card {
+    padding: 25px;
+  }
+
+  .genetics-content h2 {
+    margin-bottom: 30px;
+  }
+
+  .dna-animation,
+  .microscope-animation {
+    transform: scale(0.9);
+    transform-origin: center;
+  }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dna-pair,
+  .microscope-eyepiece,
+  .microscope-stage,
+  .microscope-light {
+    animation: none;
+  }
+
+  .genetics-card {
+    transition: none;
+  }
+
+}
+
+/* EXACT EDUCATION CARD LAYOUT */
+
+.genetics-content {
+  max-width: 1150px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+
+.genetics-card {
+  min-width: 0;
+  padding: 10px;
+  background: #29151f;
+  border: 1px solid rgba(214, 106, 134, 0.18);
+  border-radius: 17px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.genetics-card:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+/* VISUAL AREA FOR DNA AND MICROSCOPE */
+
+.education-visual {
+  width: 100%;
+  height: 153px;
+  border-radius: 19px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 13px;
+  position: relative;
+}
+
+.dna-visual {
+  background: radial-gradient(circle, #21143e, #080b19 75%);
+}
+
+.microscope-visual {
+  background: radial-gradient(circle, #650c1d, #35070f 75%);
+}
+
+.education-visual .dna-animation {
+  transform: scale(0.85);
+}
+
+.education-visual .microscope-animation {
+  transform: scale(0.85);
+}
+
+/* CARD CONTENT */
+
+.education-card-content h3 {
+  color: #f9eaf0;
+  font-family: "Lora", serif;
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0 0 9px;
+}
+
+.degree-status {
+  display: inline-block;
+  width: fit-content;
+  background: #153d2b;
+  color: #00c65a;
+  padding: 4px 11px;
+  border-radius: 20px;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+
+.genetics-description {
+  color: #e8d8df;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 13px;
+}
+
+/* SUBJECT TAGS */
+
+.genetics-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.genetics-interests span {
+  background: rgba(214, 106, 134, 0.13);
+  color: #f0c5d2;
+  border: 1px solid rgba(214, 106, 134, 0.22);
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+}
+
+/* DOWN ARROW */
+
+.education-down-arrow {
+  position: absolute;
+  left: 50%;
+  bottom: -27px;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  color: #21151b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  z-index: 5;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .education-card-content h3 {
+    font-size: 17px;
+  }
+
+  .education-visual {
+    height: 180px;
+  }
+
+  .education-down-arrow {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .genetics-card {
+    transition: none;
+  }
+}
+
+/* ===== PREMIUM EDUCATION SECTION ===== */
+
+.genetics-section {
+  position: relative;
+  padding: 110px 5%;
+  overflow: hidden;
+}
+
+.genetics-content {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.genetics-label {
+  color: #e8b5c1;
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.genetics-content > h2 {
+  font-family: "Lora", serif;
+  font-size: clamp(30px, 4vw, 46px);
+  color: #f5e9ed;
+  margin-bottom: 55px;
+}
+
+.genetics-content > h2 span {
+  color: #e8b5c1;
+  text-shadow: 0 0 20px rgba(199, 125, 145, 0.25);
+}
+
+/* Education cards */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  align-items: stretch;
+}
+
+.genetics-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(36, 21, 29, 0.78);
+  border: 1px solid rgba(199, 125, 145, 0.25);
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.genetics-card:hover {
+  border-color: rgba(232, 181, 193, 0.75);
+  box-shadow: 0 18px 50px rgba(147, 75, 100, 0.2);
+}
+
+/* Illustration area */
+
+.education-visual {
+  min-height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(
+      circle,
+      rgba(199, 125, 145, 0.16),
+      rgba(22, 13, 18, 0.1) 70%
+    );
+  border-bottom: 1px solid rgba(199, 125, 145, 0.18);
+}
+
+/* Education information */
+
+.education-card-content {
+  padding: 30px;
+}
+
+.education-card-content h3 {
+  font-family: "Lora", serif;
+  color: #f5e9ed;
+  font-size: 21px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.degree-status {
+  display: inline-block;
+  color: #e8b5c1;
+  background: rgba(199, 125, 145, 0.12);
+  border: 1px solid rgba(199, 125, 145, 0.25);
+  border-radius: 30px;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.genetics-description {
+  color: #dfcfd6;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Subject tags */
+
+.genetics-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.genetics-interests span {
+  color: #f1dce3;
+  background: rgba(147, 75, 100, 0.18);
+  border: 1px solid rgba(199, 125, 145, 0.22);
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 11px;
+  line-height: 1.6;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.genetics-interests span:hover {
+  background: rgba(199, 125, 145, 0.2);
+  border-color: #c77d91;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .genetics-section {
+    padding: 75px 5%;
+  }
+
+  .education-card-content {
+    padding: 22px;
+  }
+
+  .education-card-content h3 {
+    font-size: 18px;
+  }
+
+  .education-visual {
+    min-height: 180px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .genetics-card,
+  .genetics-interests span {
+    transition: none;
+  }
+}

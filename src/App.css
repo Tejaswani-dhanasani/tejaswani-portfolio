@@ -1,38 +1,298 @@
-.App {
-  text-align: center;
+
+/* =========================================
+   TEJASWANI PORTFOLIO
+   LUXURY MAROON DESIGN SYSTEM
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ---------- COLOR VARIABLES ---------- */
+
+:root {
+  --bg-primary: #160D12;
+  --bg-secondary: #24151D;
+  --bg-card: rgba(36, 21, 29, 0.78);
+
+  --accent: #C77D91;
+  --accent-light: #E8B5C1;
+  --accent-dark: #934B64;
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #D6C3CA;
+
+  --border: rgba(199, 125, 145, 0.25);
+
+  --shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+  --font-heading: 'Lora', serif;
+  --font-body: 'Poppins', sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
+/* ---------- RESET ---------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  margin: 0;
+}
+
+/* ---------- APP STRUCTURE ---------- */
+
+#root {
+  min-height: 100vh;
+}
+
+.App,
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+  background: transparent;
+}
+
+/* ---------- GENETICS BACKGROUND ---------- */
+
+.background-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+
+.background-layer::before {
+  content: "";
+  position: absolute;
+  inset: -5%;
+
+  background-image: var(--genetics-background);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 1;
+
+  animation: floatingGeneticsBackground 30s ease-in-out infinite alternate;
+
+  will-change: transform;
+}
+
+@keyframes floatingGeneticsBackground {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+
+  25% {
+    transform: scale(1.04) translate3d(-10px, 8px, 0);
+  }
+
+  50% {
+    transform: scale(1.07) translate3d(8px, -10px, 0);
+  }
+
+  75% {
+    transform: scale(1.04) translate3d(-5px, -5px, 0);
+  }
+
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+
+.background-layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: rgba(22, 13, 18, 0.28);
   pointer-events: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+/* ---------- BACKGROUND ANIMATION ---------- */
+
+@keyframes dnaBackgroundMotion {
+  0% {
+    transform: scale(1);
+    background-position: 48% 50%;
+  }
+
+  100% {
+    transform: scale(1.09);
+    background-position: 55% 45%;
   }
 }
 
-.App-header {
-  background-color: #282c34;
+/* ---------- PAGE CONTENT ---------- */
+
+.page-content {
+  position: relative;
+  z-index: 1;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.page-transition {
+  min-height: 100vh;
+}
+
+/* ---------- SECTION SPACING ---------- */
+
+section {
+  scroll-margin-top: 90px;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* ---------- PREMIUM BUTTONS ---------- */
+
+button,
+.primary-btn {
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+button:hover,
+.primary-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* ---------- PREMIUM CARD BASE ---------- */
+
+.premium-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.premium-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 15px 40px rgba(199, 125, 145, 0.16);
+}
+
+/* ---------- LINKS ---------- */
+
+a {
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--accent-light);
+}
+
+/* ---------- SELECTION ---------- */
+
+::selection {
+  background: var(--accent-dark);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 1024px) {
+  .background-layer::before {
+    background-position: center;
+  }
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 75px;
   }
-  to {
-    transform: rotate(360deg);
+
+  section {
+    scroll-margin-top: 75px;
   }
+
+  .background-layer::before {
+    animation-duration: 35s;
+    background-position: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .background-layer::after {
+    background-color: rgba(22, 13, 18, 0.35);
+  }
+}
+
+/* ---------- REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* ===== FLOATING CODING LAYER ===== */
+
+.app-shell {
+  position: relative;
+  isolation: isolate;
+}
+
+.background-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.floating-code-background {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.page-content {
+  position: relative;
+  z-index: 1;
+}
+
+.navbar {
+  position: relative;
+  z-index: 3;
 }

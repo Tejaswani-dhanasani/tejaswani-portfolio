@@ -1,0 +1,407 @@
+
+.experience-section {
+  background: #160d12;
+  padding: 100px 7%;
+  position: relative;
+  overflow: hidden;
+}
+
+.experience-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* HEADING */
+
+.experience-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.experience-label {
+  color: #d66a86;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.experience-heading h2 {
+  color: #fff0f4;
+  font-family: "Lora", serif;
+  font-size: clamp(30px, 4vw, 44px);
+  margin: 15px 0;
+}
+
+.experience-heading h2 span {
+  color: #d66a86;
+  font-style: italic;
+}
+
+.experience-intro {
+  color: #bbaab1;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+}
+
+/* TIMELINE */
+
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  position: relative;
+}
+
+.experience-timeline::before {
+  content: "";
+  position: absolute;
+  left: 31px;
+  top: 40px;
+  bottom: 40px;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    #d66a86,
+    #71364e
+  );
+}
+
+/* EXPERIENCE CARD */
+
+.experience-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    #2b1822,
+    #1e1118
+  );
+  border: 1px solid rgba(214, 106, 134, 0.2);
+  border-radius: 20px;
+  padding: 30px;
+  transition: transform 0.35s ease,
+              border-color 0.35s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  border-color: #d66a86;
+}
+
+/* ICON */
+
+.experience-icon {
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #432437;
+  border: 1px solid #a94e70;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.experience-icon span {
+  font-size: 27px;
+}
+
+/* CONTENT */
+
+.experience-content {
+  flex: 1;
+}
+
+.experience-category {
+  color: #d66a86;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.experience-content h3 {
+  color: #fff0f4;
+  font-family: "Lora", serif;
+  font-size: 23px;
+  margin: 12px 0 8px;
+}
+
+.experience-content h4 {
+  color: #e3a3b8;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.experience-content p {
+  color: #c6b5bd;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* SKILL TAGS */
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.experience-tags span {
+  color: #f0c5d2;
+  background: rgba(214, 106, 134, 0.12);
+  border: 1px solid rgba(214, 106, 134, 0.25);
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .experience-section {
+    padding: 75px 5%;
+  }
+
+  .experience-card {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .experience-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+  }
+
+  .experience-icon span {
+    font-size: 21px;
+  }
+
+  .experience-timeline::before {
+    left: 21px;
+  }
+
+  .experience-content h3 {
+    font-size: 19px;
+  }
+
+  .experience-content h4 {
+    font-size: 12px;
+  }
+
+  .experience-content p {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-card {
+    transition: none;
+  }
+}
+
+/* ===== PREMIUM EXPERIENCE TIMELINE ===== */
+
+.experience-section {
+  position: relative;
+  padding: 110px 5%;
+}
+
+.experience-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.experience-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.experience-label {
+  color: #e8b5c1;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.experience-heading h2 {
+  font-family: "Lora", serif;
+  font-size: clamp(30px, 4vw, 45px);
+  color: #f5e9ed;
+  margin: 15px 0;
+}
+
+.experience-heading h2 span {
+  color: #e8b5c1;
+}
+
+.experience-intro {
+  color: #dfcfd6;
+  line-height: 1.8;
+}
+
+/* Timeline layout */
+
+.experience-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  padding-left: 45px;
+}
+
+.experience-timeline::before {
+  content: "";
+  position: absolute;
+  left: 17px;
+  top: 25px;
+  bottom: 25px;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    #e8b5c1,
+    rgba(199, 125, 145, 0.15)
+  );
+}
+
+/* Experience cards */
+
+.experience-card {
+  position: relative;
+  display: flex;
+  gap: 25px;
+  padding: 32px;
+  background: rgba(36, 21, 29, 0.78);
+  border: 1px solid rgba(199, 125, 145, 0.25);
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.experience-card:hover {
+  border-color: rgba(232, 181, 193, 0.7);
+  box-shadow: 0 18px 45px rgba(147, 75, 100, 0.2);
+}
+
+/* Timeline markers */
+
+.experience-icon {
+  position: absolute;
+  left: -45px;
+  top: 30px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #24151d;
+  border: 2px solid #c77d91;
+  border-radius: 50%;
+  z-index: 2;
+  box-shadow: 0 0 18px rgba(199, 125, 145, 0.3);
+}
+
+.experience-icon span {
+  font-size: 17px;
+}
+
+/* Card content */
+
+.experience-content {
+  width: 100%;
+}
+
+.experience-category {
+  color: #e8b5c1;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.experience-content h3 {
+  font-family: "Lora", serif;
+  font-size: 22px;
+  color: #f5e9ed;
+  margin: 15px 0 10px;
+}
+
+.experience-content h4 {
+  color: #e8b5c1;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.experience-content > p {
+  color: #dfcfd6;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Experience tags */
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.experience-tags span {
+  color: #f1dce3;
+  background: rgba(147, 75, 100, 0.18);
+  border: 1px solid rgba(199, 125, 145, 0.25);
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 11px;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+  .experience-section {
+    padding: 75px 5%;
+  }
+
+  .experience-timeline {
+    padding-left: 35px;
+    gap: 25px;
+  }
+
+  .experience-timeline::before {
+    left: 12px;
+  }
+
+  .experience-icon {
+    left: -35px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .experience-card {
+    padding: 22px;
+  }
+
+  .experience-content h3 {
+    font-size: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-card {
+    transition: none;
+  }
+}
