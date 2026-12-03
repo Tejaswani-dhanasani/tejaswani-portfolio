@@ -22,17 +22,6 @@ const codingElements = [
   { text: "npm", type: "tag" },
 ];
 
-const geneticsElements = [
-  { text: "A  ·  T", type: "base" },
-  { text: "G  ·  C", type: "base" },
-  { text: "DNA", type: "dna" },
-  { text: "⌬", type: "molecule" },
-  { text: "✣", type: "molecule" },
-  { text: "X", type: "chromosome" },
-  { text: "A  ·  G", type: "base" },
-  { text: "T  ·  C", type: "base" },
-];
-
 
 function FloatingCodeBackground() {
   return (
