@@ -17,7 +17,6 @@ import About from "./components/About";
 import Contact from "./components/Contact";
 import Experience from "./components/Experience";
 import Certifications from "./components/Certifications";
-import FloatingCodeBackground from "./components/FloatingCodeBackground";
 
 import "./App.css";
 
@@ -41,8 +40,6 @@ function AnimatedPages() {
   return (
     <div className="app-shell">
 
-      {/* Permanent background */}
-   <FloatingCodeBackground />
       {/* Navbar stays outside page transitions */}
       <Navbar />
 
