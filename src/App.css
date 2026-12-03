@@ -296,3 +296,83 @@ a:hover {
   position: relative;
   z-index: 3;
 }
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Tablets */
+@media screen and (max-width: 1024px) {
+  .container {
+    width: 90%;
+  }
+
+  .projects,
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile devices */
+@media screen and (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 92%;
+    padding: 0 10px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+
+  /* Responsive grids */
+  .projects,
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* Images */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Buttons */
+  button,
+  .btn {
+    max-width: 100%;
+  }
+}
+
+/* Small mobile devices */
+@media screen and (max-width: 480px) {
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  section {
+    padding: 35px 0;
+  }
+}
