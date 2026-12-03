@@ -283,8 +283,9 @@ a:hover {
 .floating-code-background {
   position: fixed;
   inset: 0;
-  z-index: 2;
+  z-index: 0;
   pointer-events: none;
+  overflow: hidden;
 }
 
 .page-content {
@@ -294,7 +295,7 @@ a:hover {
 
 .navbar {
   position: relative;
-  z-index: 3;
+  z-index: 10;
 }
 
 /* =================================

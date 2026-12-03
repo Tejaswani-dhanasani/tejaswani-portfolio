@@ -1,17 +1,15 @@
 
-import { motion } from 'motion/react';
-import './Hero.css';
+import { motion } from "motion/react";
+import "./Hero.css";
 
 function Hero() {
   return (
-
     <section className="hero" id="home">
+
       <div className="hero-container">
-            <section className="animated-section">
 
-      </section>
+        {/* LEFT SIDE - INTRODUCTION */}
 
-        {/* LEFT SIDE */}
         <motion.div
           className="hero-content"
           initial={{ opacity: 0, x: -60 }}
@@ -23,7 +21,7 @@ function Hero() {
           </p>
 
           <h1>
-            <span> I'm </span>Tejaswani <span>Dhanasani</span>
+            <span>I'm </span>Tejaswani <span>Dhanasani</span>
           </h1>
 
           <h2>
@@ -31,27 +29,36 @@ function Hero() {
           </h2>
 
           <p className="hero-description">
-            I'm an aspiring software developer passionate about transforming creative ideas into meaningful digital experiences. I enjoy building intuitive, user-friendly applications, exploring innovative technologies, and combining creativity with problem-solving to create solutions that make a difference.
+            I'm an aspiring software developer passionate about
+            transforming creative ideas into meaningful digital
+            experiences. I enjoy building intuitive, user-friendly
+            applications, exploring innovative technologies, and
+            combining creativity with problem-solving to create
+            solutions that make a difference.
           </p>
 
           <div className="hero-buttons">
-            <a href="#projects" className="primary-btn">
+
+            <a href="/projects" className="primary-btn">
               My Work & Creations
             </a>
 
-            <a href="#contact" className="secondary-btn">
+            <a href="/contact" className="secondary-btn">
               Let's Build Something Great
             </a>
+
           </div>
         </motion.div>
 
         {/* RIGHT SIDE - PROFILE PHOTO */}
+
         <motion.div
           className="hero-image"
           initial={{ opacity: 0, scale: 0.7 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.2, delay: 0.3 }}
         >
+
           <motion.div
             className="image-frame"
             animate={{ y: [0, -12, 0] }}
@@ -61,11 +68,18 @@ function Hero() {
               ease: "easeInOut"
             }}
           >
-            <img src="/profile.jpg" alt="Tejaswani" />
+
+            <img
+              src="/profile.jpg"
+              alt="Tejaswani"
+            />
+
           </motion.div>
+
         </motion.div>
 
       </div>
+
     </section>
   );
 }
